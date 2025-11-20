@@ -1,0 +1,50 @@
+### Basic Tasks
+
+**Task 1: String Length**
+   - Use `strlen()` to find the length of a string entered by the user.
+
+**Task 2: String Copy**
+   - Use `strcpy()` to copy a string from one variable to another.
+
+**Task 3: String Concatenation**
+   - Use `strcat()` to concatenate two strings entered by the user.
+
+**Task 4: String Comparison**
+   - Use `strcmp()` to compare two strings and print whether they are equal or which one is greater.
+
+**Task 5: String Character Search**
+   - Use `strchr()` to find the first occurrence of a character in a string entered by the user.
+
+### Intermediate Tasks
+
+**Task 6: Find Substring**
+   - Use `strstr()` to find and print the substring within a string.
+
+**Task 7: Tokenize String**
+   - Use `strtok()` to split a string into tokens based on delimiters and print each token.
+
+**Task 8: Integer to String Conversion**
+   - Use `sprintf()` to convert an integer to a string and print it.
+
+### Advanced Tasks
+
+**Task 9: Find and Replace**
+    - Use a combination of `strstr()` and `strncpy()` to find a substring and replace it with another substring.
+
+
+**Task 10: Find and Replace (FROM USERS)**
+    - Find a substring and replace it with another substring.
+
+
+**Task 11: Reverse a String**
+    - Write a program that reverses a string entered by the user without using any string library functions.
+
+**Task 12: Palindrome Check**
+    - Write a program to check if a string entered by the user is a palindrome.
+
+**Task 13: Find All Occurrences of a Character**
+    - Use `strchr()` in a loop to find and print all occurrences of a character in a string.
+
+
+
+

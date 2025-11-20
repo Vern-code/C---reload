@@ -1,0 +1,59 @@
+1. **Task 1: Basic Addition Function**  
+   Write a function that takes two integers as parameters and returns their sum.
+
+2. **Task 2: Maximum of Two Numbers**  
+   Create a function that takes two integers and returns the greater of the two.
+
+3. **Task 3: Factorial Calculation**  
+   Implement a function that calculates the factorial of a non-negative integer.
+
+4. **Task 4: Palindrome Checker**  
+   Write a function that checks if a given string is a palindrome (reads the same forwards and backwards).
+
+5. **Task 5: Prime Number Checker**  
+   Create a function that determines if a given number is prime.
+
+6. **Task 6: Fibonacci Sequence**  
+   Implement a function that returns the nth Fibonacci number.
+
+7. **Task 7: String Length**  
+   Write a function that returns the length of a given string (without using `strlen`).
+
+8. **Task 8: Swap Two Numbers**  
+   Create a function that swaps the values of two integers using pointers.
+
+9. **Task 9: Temperature Conversion**  
+   Implement a function that converts temperatures from Celsius to Fahrenheit and vice versa.
+
+10. **Task 10: Count Vowels**  
+    Write a function that counts the number of vowels in a given string.
+
+11. **Task 11: Reverse String**  
+    Write a function that reverses a given string.
+
+12. **Task 12: String Copy**  
+    Implement a function that copies a string from one location to another (similar to `strcpy`).
+
+13. **Task 13: String Concatenation**  
+    Write a function that concatenates two strings into a third string (similar to `strcat`).
+
+14. **Task 14: Count Occurrences of a Character**  
+    Create a function that counts the number of times a specific character appears in a string.
+
+15. **Task 15: Find the Greatest of Three Numbers**  
+    Write a function that takes three integers and returns the greatest of the three.
+
+16. **Task 16: Sum of First N Natural Numbers**  
+    Implement a function that calculates the sum of the first N natural numbers.
+
+17. **Task 17: Power Calculation**  
+    Write a function that computes the result of raising a number to a power (e.g., `base^exponent`).
+
+18. **Task 18: Check for Even or Odd**  
+    Create a function that checks if a given integer is even or odd.
+
+19. **Task 19: Digit Sum**  
+    Implement a function that calculates the sum of the digits of a given integer.
+
+20. **Task 20: Print Multiplication Table**  
+    Create a function that prints the multiplication table for a given number up to 10.

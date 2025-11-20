@@ -1,0 +1,83 @@
+/// BEGINNER ////
+
+### Task 1: Simple Arithmetic
+Write a program that declares two integer variables, assigns them values, and prints their sum, difference, product, quotient, and remainder.
+
+### Task 2: User Input
+Write a program that prompts the user to enter two integers, then prints their sum, difference, product, quotient, and remainder.
+
+### Task 3: Character and ASCII
+Write a program that prompts the user to enter a character, then prints the character and its ASCII value.
+
+### Task 4: Basic Math Operations with Floats
+Write a program that declares two float variables, assigns them values, and prints their sum, difference, product, and quotient.
+
+### Task 5: Temperature Conversion
+Write a program that prompts the user to enter a temperature in Celsius, converts it to Fahrenheit, and prints the result. (Use the formula: `F = C * 9/5 + 32`)
+
+### Task 6: Rectangle Area and Perimeter
+Write a program that prompts the user to enter the length and width of a rectangle, then calculates and prints the area and perimeter.
+
+### Task 7: Circle Area and Circumference
+Write a program that prompts the user to enter the radius of a circle, then calculates and prints the area and circumference. (Use the formula: `Area = π * r^2` and `Circumference = 2 * π * r`, with `π` approximated as 3.14)
+
+### Task 8: Simple Interest Calculation
+Write a program that prompts the user to enter the principal amount, rate of interest, and time (in years). Calculate and print the simple interest. (Use the formula: `Simple Interest = (Principal * Rate * Time) / 100`)
+
+### Task 9: Even or Odd
+Write a program that prompts the user to enter an integer and prints whether the integer is even or odd. 
+
+### Task 10: Larger of Two Numbers
+Write a program that prompts the user to enter two integers and prints the larger of the two numbers.
+
+### Task 11: Grade Categorization
+Write a program that prompts the user to enter a student's score (0-100) and categorizes the score into grades (A, B, C, D, F).
+
+### Task 12: Simple Calculator
+Write a program that prompts the user to enter two numbers and an operator (`+`, `-`, `*`, `/`). Perform the corresponding operation and print the result.
+
+### Task 13: Sum of Digits
+Write a program that prompts the user to enter a positive integer and prints the sum of its digits.
+
+### Task 14: Reverse a Number
+Write a program that prompts the user to enter a positive integer and prints its reverse.
+
+### Task 15: Palindrome Check
+Write a program that prompts the user to enter a positive integer and checks if it is a palindrome (reads the same forward and backward).
+
+### Task 16: Factorial Calculation
+Write a program that prompts the user to enter a non-negative integer and calculates its factorial.
+
+### Task 17: Fibonacci Series
+Write a program that prompts the user to enter a positive integer `n` and prints the first `n` numbers of the Fibonacci series.
+
+### Task 18: Prime Number Check
+Write a program that prompts the user to enter a positive integer and checks if it is a prime number.
+
+### Task 19: Sum of First N Natural Numbers
+Write a program that prompts the user to enter a positive integer `n` and calculates the sum of the first `n` natural numbers.
+
+### Task 20: Multiplication Table
+Write a program that prompts the user to enter a positive integer and prints the multiplication table for that number up to 10.
+
+### Taks 21: GCD Calculation
+Write a program that prompts the user to enter two positive integers and calculates their greatest common divisor (GCD).
+
+### Task 22: Fibonacci Sum Calculation
+Write a program that prompts the user to enter a positive integer `n`. Calculate the sum of the first `n` Fibonacci numbers using a loop (similar to Task 17: Fibonacci Series).
+
+### Task 23: Reverse a String
+Write a program that prompts the user to enter a string and prints its reverse. Implement this using a loop and without using arrays.
+
+### Task 24: Palindrome String Check
+Modify Task 15 to create a program that prompts the user to enter a string and checks if it is a palindrome 
+(reads the same forward and backward). Use loops and conditionals to implement the palindrome check.
+
+### Task 25: Multiplication Table Range
+Write a program that prompts the user to enter two positive integers: `start` and `end`. 
+Print the multiplication table for each number from `start` to `end`, up to 10. Ensure `start` is less than or equal to `end`.
+
+### Task 26: GCD for Multiple Numbers
+Enhance Task 21 to calculate the greatest common divisor (GCD) of three positive integers entered by the user. 
+Implement this using loops and the Euclidean algorithm, considering the lessons from the previous task.
+

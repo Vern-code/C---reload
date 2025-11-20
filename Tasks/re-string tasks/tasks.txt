@@ -1,0 +1,29 @@
+### Task 1: Count Characters
+Write a program that counts the number of characters in a string entered by the user.
+
+**Hint**: Use a loop to iterate through the characters in the string until you encounter the null terminator (`'\0'`).
+
+### Task 2: Reverse a String
+Write a program that reverses a string entered by the user.
+
+**Hint**: Use a loop to swap characters from the beginning and end of the string, moving towards the center.
+
+### Task 3: Compare Two Strings
+Write a program that compares two strings entered by the user and prints if they are equal or not.
+
+**Hint**: Use a loop to compare each character of the two strings until you encounter a difference or the null terminator.
+
+### Task 4: Copy a String
+Write a program that copies a string entered by the user into another string.
+
+**Hint**: Use a loop to copy each character from the source string to the destination string until you encounter the null terminator.
+
+### Task 5: Concatenate Two Strings
+Write a program that concatenates two strings entered by the user.
+
+**Hint**: Use a loop to copy the first string into the destination array, then use another loop to append the second string to the destination array.
+
+### Task 6: Find Substring
+Write a program that checks if a substring exists within a string entered by the user.
+
+**Hint**: Use nested loops to compare the substring with segments of the main string.

@@ -1,0 +1,50 @@
+*******Task 1: Single Student Record
+Define a struct Student with fields: name (string), age (int), and gpa (float).
+Dynamically allocate memory for one student, assign values from user input, and print the details.
+
+*******Task 2: Array of Students
+Ask the user how many students they want to store.
+Dynamically allocate memory for that many students. Input their details and display them all.
+Free the memory at the end.
+
+*******Task 3: Highest Salary Employee
+Define a struct Employee with id (int), name (string), and salary (float).
+Dynamically allocate an array of employees.
+Write a function that takes the array and returns the employee with the highest salary.
+
+*******Task 4: Course with Students
+Define a struct Course containing course_name (string), num_students (int), and a pointer to a dynamically allocated array of Student structs.
+Ask for the course name and number of students, then allocate memory for the students and input their details. Print all course and student information.
+
+*******Task 5: Dynamic String Allocation
+Modify your Student struct so that name is a char* instead of a fixed array.
+For each student, allocate memory for the name based on its length. This ensures you only use as much memory as needed for each input.
+
+*******Task 6: Book Records with Search
+Define a struct Book with title, author, year, and price.
+Dynamically allocate memory for an array of books.
+Write functions to add new books, search for a book by title, and display all books after a given year.
+
+*******Task 7: Student Database with Functions
+Create a program that manages student records with the following operations:
+Add a new student (reallocate memory if needed).
+Find a student by name.
+Calculate the average GPA of all students.
+Use functions to handle each operation.
+
+*******Task 8: Nested Allocation Practice
+Create a struct Department with a dept_name and a pointer to dynamically allocated courses.
+Each Course has a name and a dynamic array of students.
+Allow the user to create a department, add courses, and add students to courses. Display all details.
+
+*******Task 9: Library Management (Mini Project)
+Build a small library system using struct Book.
+Support operations to:
+Add books (expand memory with realloc).
+Search by author.
+Sort books by year of publication.
+Free all memory before exiting.
+
+*******Task 10: Pointer-to-Struct Functions
+Write functions that accept pointers to your structs (like Student*, Employee*, etc.) and modify their values inside the function.
+Practice updating a student’s GPA or an employee’s salary by passing the struct pointer.

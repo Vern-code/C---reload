@@ -1,0 +1,17 @@
+### Tasks to Practice `sprintf()`
+Here are a few tasks to help you practice using `sprintf()`:
+
+1. **Task 1: Format and Store Personal Information**
+   - Use `sprintf()` to format and store a person's name, age, and city in a string, then print it.
+
+2. **Task 2: Format a List of Items**
+   - Use `sprintf()` to format and store a list of items and their prices in a string, then print it.
+
+3. **Task 3: Create a Formatted Report**
+   - Use `sprintf()` to create a formatted report containing a title, date, and a list of key metrics with their values, then print it.
+
+4. **Task 4: Decimal to Hexadecimal Conversion**
+   - Use `sprintf()` to convert an integer to its hexadecimal representation and store it in a string, then print it.
+
+5. **Task 5: Format Floating-Point Numbers**
+   - Use `sprintf()` to format and store multiple floating-point numbers with different precisions in a string, then print it.

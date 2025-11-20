@@ -1,0 +1,65 @@
+1. **Task 1: Print Variable Address**  
+   Write a program to print the memory address of a variable using a pointer.  
+
+2. **Task 2: Modify Variable Value Using Pointer**  
+   Create a program that modifies the value of a variable using a pointer.  
+
+3. **Task 3: Access Array Elements Using Pointers**  
+   Write a program to access and print elements of an array using pointers.  
+
+4. **Task 4: Reverse a String Using Pointers**  
+   Implement a function that reverses a given string in place using pointers.  
+
+5. **Task 5: Modify Array Elements with Pointers**  
+   Write a program that modifies each element of an array by doubling its value using pointers.  
+
+6. **Task 6: Pointer Arithmetic**  
+   Use pointer arithmetic to find the sum of elements in an array without using array indexing.  
+
+7. **Task 7: Find Maximum Element in an Array**  
+   Create a function that finds the largest element in an array.  
+
+7-2. **Task 7-2: Find Maximum Element in an Array**  
+   Create a function that finds the largest element in an array using pointers.
+
+8. **Task 8: Character Count in a String**  
+   Write a function that counts the number of occurrences of a specific character in a string using pointers.  
+
+9. **Task 9: Copy String Using Pointers**  
+   Implement a function that copies a string from one location to another using pointers (similar to `strcpy`).  
+
+10. **Task 10: Compare Two Strings Using Pointers**  
+    Write a function that compares two strings to determine if they are equal(similar to `strcmp`).  
+
+10-2. **Task 10-2: Compare Two Strings Using Pointers**  
+    Write a function that compares two strings to determine if they are equal, using pointers (similar to `strcmp`).
+
+11. **Task 11: Sum of Matrix Elements Using Pointers**  
+    Write a program that calculates the sum of all elements in a 2D matrix using pointers.  
+
+12. **Task 12: Reverse an Array Using Pointers**  
+    Implement a program that reverses an array in place using pointers.  
+
+13. **Task 13: Find Length of a String Using Pointers**  
+    Write a function to determine the length of a string using pointers (without `strlen`).  
+
+14. **Task 14: Check Palindrome String Using Pointers**  
+    Write a function to check if a string is a palindrome using pointers.  
+
+15. **Task 15: Count Vowels Using Pointers**  
+    Create a function that counts the number of vowels in a string using pointers.  
+
+16. **Task 16: Copy an Array Using Pointers**  
+    Write a program to copy the contents of one array to another using pointers.  
+
+17. **Task 17: Shift Elements in Array Using Pointers**  
+    Implement a function to cyclically shift the elements of an array one position to the right using pointers.  
+
+18. **Task 18: Pointer to Pointer (Double Pointer)**  
+    Create a program to demonstrate the use of a pointer to a pointer by accessing and modifying a variable.  
+
+19. **Task 19: Find Min and Max in Array Using Pointers**  
+    Write a program to find the smallest and largest elements in an array using pointers.  
+
+20. **Task 20: Count Words in a String Using Pointers**  
+    Write a function to count the number of words in a string using pointers.  

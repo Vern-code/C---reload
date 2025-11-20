@@ -1,0 +1,65 @@
+### Task 1: Sum of Array Elements
+Write a program that takes an array of integers and calculates the sum of all the elements.
+
+**What to Do:**
+1. Define an array with a few integer values.
+2. Iterate through the array to calculate the sum of the elements.
+3. Print the calculated sum.
+
+### Task 2: Find the Largest Element in an Array
+Write a program that finds and prints the largest element in an array of integers.
+
+**What to Do:**
+1. Define an array with a few integer values.
+2. Iterate through the array to find the largest element.
+3. Print the largest element found.
+
+### Task 3: Reverse an Array
+Write a program that reverses the elements of an array.
+
+**What to Do:**
+1. Define an array with a few integer values.
+2. Reverse the order of the elements in the array.
+3. Print the array with its elements in reversed order.
+
+### Task 4: Count Even and Odd Elements
+Write a program that counts the number of even and odd elements in an array of integers.
+
+**What to Do:**
+1. Define an array with a few integer values.
+2. Iterate through the array to count how many elements are even and how many are odd.
+3. Print the counts of even and odd elements.
+
+### Task 5: Find the Second Largest Element
+Write a program that finds the second largest element in an array of integers.
+
+**What to Do:**
+1. Define an array with a few integer values.
+2. Iterate through the array to find the second largest element.
+3. Print the second largest element found.
+
+### Task 6: Merge Two Arrays
+Write a program that merges two arrays into a third array.
+
+**What to Do:**
+1. Define two arrays with a few integer values each.
+2. Merge the elements of the two arrays into a third array.
+3. Print the elements of the merged array.
+
+### Task 7: Remove Duplicates from an Array
+Write a program that removes duplicate elements from an array.
+
+**What to Do:**
+1. Define an array with a few integer values, including some duplicates.
+2. Remove the duplicate elements from the array.
+3. Print the array without duplicates.
+
+### Task 8: Average of Array Elements
+Write a program that calculates the average of all elements in an array of integers.
+
+Steps:
+
+1. Declare and initialize an array with some integer values.
+2. Calculate the sum of all elements in the array.
+3. Find the average by dividing the sum by the number of elements.
+4. Print the average.

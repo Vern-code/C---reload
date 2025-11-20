@@ -1,0 +1,49 @@
+### **Task 1: Sum of All Elements**
+Write a program that declares a 2D array (any size you choose), uses nested loops to visit every element, and prints the total sum of all values stored in the array.
+
+---
+
+### **Task 2: Row-wise Sum**
+Write a program that uses a 2D array and prints the sum of each row separately. Use a loop for each row and another loop to move across the columns.
+
+---
+
+### **Task 3: Column-wise Sum**
+Write a program that prints the sum of each column in a 2D array. This time, your outer loop should represent columns and your inner loop should move across rows.
+
+---
+
+### **Task 4: Maximum and Minimum Element**
+Write a program that finds and prints the largest and smallest values in a 2D array by checking all elements using nested loops.
+
+---
+
+### **Task 5: Even and Odd Counter**
+Write a program that goes through all elements of a 2D array and counts how many numbers are even and how many are odd. Print the results.
+
+---
+
+### **Task 6: Print a Matrix Neatly**
+Write a program that stores a 2D array and prints it in a matrix/table format using nested loops, with each row printed on a new line.
+
+---
+
+### **Task 7: Input into a 2D Array (Using a Function)**
+Write a program that has a function which asks the user to enter all elements of a 2D array, fills the array, and returns the values through the array parameter.
+
+---
+
+### **Task 8: Print a 2D Array (Using a Function)**
+Write a program that has a function that receives a 2D array and prints it neatly in matrix form using nested loops.
+
+---
+
+### **Task 9: Transpose of a Matrix**
+Write a program that stores a square 2D array (same number of rows and columns), creates another 2D array to store the transpose, and prints both the original and the transposed matrices.
+
+---
+
+### **Task 10: Add Two Matrices**
+Write a program that stores two 2D arrays of the same size, adds them together element by element, stores the results in a third array, and then prints the resulting matrix.
+
+---

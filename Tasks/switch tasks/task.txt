@@ -1,0 +1,43 @@
+### Task 1: Basic Calculator
+Write a program that prompts the user to enter two numbers and a character representing an arithmetic operation (`+`, `-`, `*`, `/`). 
+Use a `switch` statement to perform the corresponding operation and print the result. 
+If an invalid operation is entered, print an error message.
+
+### Task 2: Day of the Week
+Write a program that prompts the user to enter a number (1-7) representing a day of the week. 
+Use a `switch` statement to print the name of the day (e.g., 1 for Monday, 2 for Tuesday, etc.). 
+If the user enters a number outside this range, print "Invalid day".
+
+### Task 3: Grade Evaluation
+Write a program that prompts the user to enter a character representing a grade (`A`, `B`, `C`, `D`, `F`). 
+Use a `switch` statement to print a message corresponding to the grade (e.g., `A` for "Excellent", `B` for "Good", `C` for "Average", `D` for "Below Average", `F` for "Fail"). 
+If an invalid grade is entered, print "Invalid grade".
+
+### Task 4: Traffic Light
+Write a program that prompts the user to enter a character representing a traffic light color 
+(`R` for red, `Y` for yellow, `G` for green). Use a `switch` statement to print a message corresponding to the color 
+(e.g., `R` for "Stop", `Y` for "Get Ready", `G` for "Go"). 
+If an invalid color is entered, print "Invalid color".
+
+### Task 5: Month Days
+Write a program that prompts the user to enter a number (1-12) representing a month of the year. 
+Use a `switch` statement to print the number of days in that month. For February, assume it has 28 days. 
+If an invalid number is entered, print "Invalid month".
+
+### Task 6: Season Finder
+Write a program that prompts the user to enter a number (1-12) representing a month of the year. 
+Use a `switch` statement to print the corresponding season (e.g., 12, 1, 2 for "Winter"; 3, 4, 5 for "Spring"; 6, 7, 8 for "Summer"; 9, 10, 11 for "Autumn"). 
+If an invalid number is entered, print "Invalid month".
+
+### Task 7: Menu-Driven Program
+Write a program that presents a menu to the user with the following options:
+1. Print "Hello, World!"
+2. Print the current sum of two numbers
+3. Exit
+
+Use a `switch` statement to perform the corresponding action based on the user's choice. If an invalid choice is entered, print "Invalid choice".
+
+### Task 8: Simple Vending Machine
+Write a program that simulates a simple vending machine. The program should prompt the user to enter a number corresponding to an item 
+(1 for Chips, 2 for Chocolate, 3 for Soda). 
+Use a `switch` statement to print the selected item. If an invalid number is entered, print "Invalid selection".

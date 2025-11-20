@@ -1,0 +1,22 @@
+### Task 1: Sum of Positive Numbers
+Write a program that repeatedly prompts the user to enter a positive number. The program should keep track of the sum of the entered numbers. 
+When the user enters a negative number, the program should display the total sum and terminate.
+
+### Task 2: Password Validation
+Write a program that prompts the user to enter a password. The program should continue prompting the user until they enter the correct password (e.g., "password123"). 
+Once the correct password is entered, display a message saying "Access Granted".
+
+### Task 3: Menu-Driven Program
+Write a program that presents a menu to the user with the following options:
+1. Print "Hello, World!"
+2. Print the current sum of numbers entered so far (start with 0)
+3. Reset the sum to 0
+4. Exit
+Use a `do-while` loop to repeatedly display the menu until the user chooses to exit. The user should be able to perform the chosen action and then see the menu again.
+
+### Task 4: Multiplication Table
+Write a program that prompts the user to enter a positive integer. The program should then display the multiplication table for that number up to 10 using a `do-while` loop.
+
+### Task 5: Average of Positive Numbers
+Write a program that repeatedly prompts the user to enter positive numbers. The program should calculate the average of the entered positive numbers. 
+When the user enters a negative number, the program should display the calculated average and terminate.

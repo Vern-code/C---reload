@@ -1,0 +1,28 @@
+### Practice Tasks
+
+#### Task 1: Print Even Numbers
+Write a program that prints all even numbers between 1 and 100.
+
+#### Task 2: Factorial Calculation
+Write a program that prompts the user to enter a positive integer and calculates the factorial of that number using a `for` loop.
+
+#### Task 3: Reverse Order Printing
+Write a program that prints the numbers from 10 to 1 in reverse order using a `for` loop.
+
+#### Task 4: Sum of Squares
+Write a program that calculates the sum of squares of the first `n` natural numbers. For example, for `n = 3`, it should calculate \(1^2 + 2^2 + 3^2\).
+
+#### Task 5: Multiples of a Number
+Write a program that prompts the user to enter a positive integer and then prints all multiples of that number up to 100.
+
+#### Task 6: Power Calculation
+Write a program that prompts the user to enter a base and an exponent and then calculates the result of base raised to the power of the exponent using a `for` loop.
+
+#### Task 7: Print a Square Pattern
+Write a program that prompts the user to enter the side length of a square and then prints a square pattern of asterisks (`*`) using nested `for` loops.
+
+#### Task 8: Find Prime Numbers
+Write a program that prints all prime numbers between 1 and 100 using nested `for` loops.
+
+#### Task 9: Fibonacci Sequence
+Write a program that prompts the user to enter a positive integer `N` and then prints the first `N` numbers in the Fibonacci sequence using a `for` loop.
